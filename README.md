@@ -9,7 +9,7 @@ A
 mod for highlighting holds.
 
 This mod is a reimplementation of [PoY-Colorblind-Holds](https://github.com/Elvonia/PoY-Colorblind-Holds)
-which works with the peak editor and provides some QoL improvements.
+which works in the peak editor and provides some QoL improvements.
 
 # Overview
 - [Installing](#installing)
